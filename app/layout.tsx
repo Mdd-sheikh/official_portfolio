@@ -1,6 +1,8 @@
 import type { Metadata, Viewport } from "next";
 import { Space_Grotesk, Archivo_Narrow } from "next/font/google";
 import Consent from "@/components/Consent";
+import ContactDrawer from "@/components/ContactDrawer";
+import { Cursor } from "@/components/Fx";
 import { profile } from "@/lib/data";
 import { siteName, siteUrl, adsenseClient } from "@/lib/site";
 import "./tailwind.css";
@@ -12,6 +14,10 @@ import "./shots.css";
 import "./pages.css";
 import "./labs.css";
 import "./studio.css";
+import "./prisma.css";
+import "./drawer.css";
+import "./testimonials.css";
+import "./cursor.css";
 
 const font = Space_Grotesk({
   variable: "--font-main",
@@ -72,6 +78,8 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     <html lang="en" className={`${font.variable} ${cond.variable}`}>
       <body>
         {children}
+        <Cursor />
+        <ContactDrawer />
         <Consent />
       </body>
     </html>

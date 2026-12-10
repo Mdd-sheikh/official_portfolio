@@ -1,6 +1,6 @@
 export const themes = {
   black: { label: "Matte Black", dot: "#0c0c0c" },
-  white: { label: "Matte White", dot: "#e9e7e2" },
+  white: { label: "Matte White", dot: "#e1e0cc" },
 } as const;
 
 export type ThemeName = keyof typeof themes;
@@ -22,8 +22,4 @@ export function savedTheme(): ThemeName | null {
   } catch {
     return null;
   }
-}
-
-export function openSection(id: "projects" | "about" | "extra" | "contact") {
-  window.dispatchEvent(new CustomEvent("open-section", { detail: id }));
 }

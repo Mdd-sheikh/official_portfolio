@@ -102,8 +102,7 @@ const defaultNav: NavItem[] = [
   { label: "Skills", href: "#skills" },
   { label: "Projects", href: "/projects" },
   { label: "Blog", href: "/blog" },
-  { label: "Explore", href: "#explore" },
-  { label: "Menu", href: "#open" },
+  { label: "Work", href: "#projects-deal" },
 ];
 
 const PrismaHero = ({
@@ -135,16 +134,33 @@ const PrismaHero = ({
 
         {/* Navbar */}
         <nav aria-label="Sections" className="absolute left-1/2 top-0 z-20 -translate-x-1/2">
-          <div className="flex items-center gap-3 rounded-b-2xl bg-black px-4 py-2 sm:gap-6 md:gap-12 md:rounded-b-3xl md:px-8 lg:gap-14">
-            {navItems.map((item) => (
-              <Link
-                key={item.label}
-                href={item.href}
-                className="no-underline text-[10px] text-[#E1E0CC]/80 transition-colors hover:text-[#E1E0CC] sm:text-xs md:text-sm"
-              >
-                {item.label}
-              </Link>
-            ))}
+          <div className="flex items-center gap-1 rounded-b-3xl bg-black px-3 pb-3 pt-3 shadow-[0_20px_50px_-20px_rgba(0,0,0,0.9),inset_0_0_0_1px_rgba(255,255,255,0.1)] sm:gap-2 sm:px-5 md:rounded-b-[2rem] md:px-7 md:pb-4 md:pt-4">
+            {/* Page links: desktop only. On phones the Menu button opens the full-screen menu instead. */}
+            {navItems.map((item) => {
+              const cls = "hidden rounded-full px-3.5 py-1.5 text-sm text-[#E1E0CC]/70 no-underline transition-colors hover:bg-white/10 hover:text-[#E1E0CC] md:inline-flex md:px-5 md:py-2 md:text-[15px]";
+              // In-page anchors (#skills) use a plain <a>; page links use next/link.
+              return item.href.startsWith("#") ? (
+                <a key={item.label} href={item.href} className={cls}>{item.label}</a>
+              ) : (
+                <Link key={item.label} href={item.href} className={cls}>{item.label}</Link>
+              );
+            })}
+            {/* Phones only: opens the menu overlay (hash #open). */}
+            <a
+              href="#open"
+              aria-haspopup="dialog"
+              className="rounded-full px-4 py-2 text-sm text-[#E1E0CC] no-underline ring-0 transition-colors hover:bg-white/10 md:hidden"
+              style={{ boxShadow: "inset 0 0 0 1px rgba(225,224,204,0.3)" }}
+            >
+              Menu
+            </a>
+            {/* Contact opens the contact drawer (any link to /contact does). */}
+            <Link
+              href="/contact"
+              className="ml-1 rounded-full bg-[#E1E0CC] px-4 py-2 text-sm font-medium text-black no-underline transition-transform hover:scale-105 md:px-6 md:text-[15px]"
+            >
+              Contact
+            </Link>
           </div>
         </nav>
 

@@ -2,7 +2,7 @@
 
 import { useEffect, useMemo, useRef, useState } from "react";
 import { projects } from "@/lib/data";
-import { applyTheme, openSection, savedTheme, themes, type ThemeName } from "@/lib/theme";
+import { applyTheme, savedTheme, themes, type ThemeName } from "@/lib/theme";
 
 type Action = { id: string; label: string; hint: string; run: () => void };
 
@@ -28,15 +28,12 @@ export default function Dock() {
 
   const actions = useMemo<Action[]>(() => [
     { id: "top", label: "Go to top", hint: "Section", run: go("top") },
-    { id: "visitor", label: "Hello, visitor", hint: "Section", run: go("visitor") },
+    { id: "clients", label: "For clients", hint: "Section", run: go("clients") },
     { id: "skills", label: "Skills lab", hint: "Section", run: go("skills") },
     { id: "terminal", label: "Terminal", hint: "Section", run: go("terminal") },
     { id: "process", label: "How I work", hint: "Section", run: go("process") },
-    { id: "explore", label: "Explore cards", hint: "Section", run: go("explore") },
-    { id: "p", label: "Open Projects panel", hint: "Panel", run: () => openSection("projects") },
-    { id: "a", label: "Open About panel", hint: "Panel", run: () => openSection("about") },
-    { id: "x", label: "Open Extra-curricular panel", hint: "Panel", run: () => openSection("extra") },
-    { id: "c", label: "Open Contact panel", hint: "Panel", run: () => openSection("contact") },
+    { id: "work", label: "Selected projects", hint: "Section", run: go("projects-deal") },
+    { id: "c", label: "Open Contact panel", hint: "Panel", run: () => { window.dispatchEvent(new CustomEvent("open-contact")); } },
     ...projects.map((p) => ({ id: p.url, label: `Visit ${p.title}`, hint: "Live site ↗", run: () => { window.open(p.url, "_blank", "noopener,noreferrer"); } })),
     ...(Object.keys(themes) as ThemeName[]).map((t) => ({ id: `t-${t}`, label: `Theme: ${themes[t].label}`, hint: "Colour", run: () => applyTheme(t) })),
   ], []);

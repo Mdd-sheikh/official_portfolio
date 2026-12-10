@@ -9,7 +9,7 @@ export default function Hero() {
         title={profile.name}
         description={`${profile.role}. ${profile.tagline}`}
         ctaLabel="See my work"
-        ctaHref="#explore"
+        ctaHref="#projects-deal"
       />
 
       <div className="marquee" aria-hidden="true">

@@ -1,0 +1,21 @@
+/* Multicolour cursor: rainbow ring + soft glow + a canvas of sparks that spread out as the pointer moves. Loaded last. */
+.cursor-trail { position: fixed; inset: 0; width: 100vw; height: 100vh; z-index: 299; pointer-events: none; }
+@media (pointer: coarse) { .cursor-trail { display: none; } }
+
+.cursor-halo::before,
+.cursor-halo::after {
+  content: ""; position: absolute; border-radius: 50%;
+  background: conic-gradient(#ff4d6d, #ffb703, #4ade80, #22d3ee, #8b5cf6, #ff4d6d);
+  animation: cursor-rot 3.5s linear infinite;
+}
+.cursor-halo::before {
+  display: block; width: 44px; height: 44px; margin: -22px 0 0 -22px; border: 0; transform: scale(1);
+  -webkit-mask: radial-gradient(farthest-side, transparent calc(100% - 2.5px), #000 calc(100% - 2px));
+  mask: radial-gradient(farthest-side, transparent calc(100% - 2.5px), #000 calc(100% - 2px));
+  transition: transform .35s var(--ease-out);
+}
+.cursor-halo.is-hot::before { transform: scale(1.7); background: conic-gradient(#ff4d6d, #ffb703, #4ade80, #22d3ee, #8b5cf6, #ff4d6d); border: 0; }
+.cursor-halo::after { width: 96px; height: 96px; margin: -48px 0 0 -48px; filter: blur(24px); opacity: 0.32; transition: opacity .35s, transform .35s var(--ease-out); }
+.cursor-halo.is-hot::after { opacity: 0.5; transform: scale(1.25); }
+@keyframes cursor-rot { to { rotate: 360deg; } }
+@media (prefers-reduced-motion: reduce) { .cursor-halo::before, .cursor-halo::after { animation: none; } }

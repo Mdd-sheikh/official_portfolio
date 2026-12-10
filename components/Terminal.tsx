@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState, type FormEvent, type KeyboardEvent } from "react";
 import { profile, projects, skillGroups } from "@/lib/data";
-import { applyTheme, openSection, themes, type ThemeName } from "@/lib/theme";
+import { applyTheme, themes, type ThemeName } from "@/lib/theme";
 import { Reveal } from "@/components/Fx";
 
 type Line = { kind: "in" | "out"; text: string };
@@ -48,14 +48,11 @@ function run(cmd: string): string | null {
       applyTheme(arg as ThemeName);
       return `theme set to ${arg}`;
     }
-    case "whoami": {
-      let n = "";
-      try { n = localStorage.getItem("visitor-name") ?? ""; } catch { /* ignore */ }
-      return n ? `${n}, my favourite visitor` : "guest (tell me your name in the Hello, visitor section)";
-    }
+    case "whoami":
+      return "guest (welcome, take a look around)";
     case "sudo":
       if (arg === "hire-me") {
-        setTimeout(() => openSection("contact"), 600);
+        setTimeout(() => window.dispatchEvent(new CustomEvent("open-contact")), 600);
         return "permission granted ✔  opening contact …";
       }
       return "nice try";

@@ -1,19 +1,17 @@
 import Hero from "@/components/Hero";
-import Explore from "@/components/Explore";
-import Visitor from "@/components/Visitor";
+import ClientStory from "@/components/ClientStory";
+import Testimonials from "@/components/Testimonials";
 import Skills from "@/components/Skills";
-import Pipeline from "@/components/Pipeline";
+import Principles from "@/components/Principles";
 import Terminal from "@/components/Terminal";
-import Estimator from "@/components/Estimator";
 import MenuOverlay from "@/components/MenuOverlay";
 import Services from "@/components/Services";
 import SendForm from "@/components/SendForm";
-import CaseStudies from "@/components/CaseStudies";
-import ImageLab from "@/components/ImageLab";
+import ProjectDeal from "@/components/ProjectDeal";
 import Dock from "@/components/Dock";
 import Intro from "@/components/Intro";
 import { Footer } from "@/components/PageShell";
-import { Counter, Cursor, Reveal, ScrollProgress } from "@/components/Fx";
+import { Counter, Reveal, ScrollProgress } from "@/components/Fx";
 import { profile, projects } from "@/lib/data";
 import { siteUrl } from "@/lib/site";
 
@@ -68,12 +66,11 @@ export default function Home() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }} />
       <Intro />
       <MenuOverlay />
-      <Cursor />
       <ScrollProgress />
       <div id="page-root">
         <Hero />
         <main id="main">
-          <Visitor />
+          <ClientStory />
 
           <section className="numbers" id="numbers" aria-labelledby="numbers-title">
             <h2 id="numbers-title" className="sr">Numbers</h2>
@@ -90,11 +87,9 @@ export default function Home() {
           </section>
 
           <Skills />
-          <Pipeline />
+          <Principles />
           <Terminal />
-          <CaseStudies />
-          <ImageLab />
-          <Estimator />
+          <ProjectDeal />
 
           <section className="process" id="process" aria-labelledby="process-title">
             <Reveal>
@@ -115,8 +110,8 @@ export default function Home() {
           </section>
 
           <Services />
-          <Explore />
           <SendForm />
+          <Testimonials />
         </main>
         <Footer />
       </div>

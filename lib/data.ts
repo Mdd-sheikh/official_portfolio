@@ -99,3 +99,15 @@ export const extras = [
 export const marquee = [
   "Node.js", "Express.js", "Razorpay", "Cloudinary", "Shipmozo", "AWS", "Claude", "Next.js", "E-commerce", "Animation",
 ];
+
+// SAMPLE voices that fill the testimonial layout. Replace each one with a real client's words and name
+// (and set sample to false). While any entry has sample: true, the section says so on the page.
+export const testimonials = [
+  { name: "Aarav", role: "Store owner", hue: 215, sample: true, quote: "Our online store finally loads fast, and checkout feels simple for customers." },
+  { name: "Meera", role: "Founder", hue: 345, sample: true, quote: "Payments, shipping and images all just worked together. I never had to chase anything." },
+  { name: "Rohan", role: "Café owner", hue: 140, sample: true, quote: "The menu and ordering page looks sharp on every phone our guests use." },
+  { name: "Isha", role: "Product designer", hue: 275, sample: true, quote: "Clear updates and quick replies. It felt like having a developer on our own team." },
+  { name: "Kabir", role: "Agency lead", hue: 25, sample: true, quote: "Clean code and a tidy handover meant we could keep building on it ourselves." },
+  { name: "Sana", role: "Boutique owner", hue: 170, sample: true, quote: "Our site looks premium, and it finally shows up when people search for us." },
+  { name: "Dev", role: "Startup founder", hue: 0, sample: true, quote: "From idea to live site in a few weeks, with no surprises along the way." },
+];

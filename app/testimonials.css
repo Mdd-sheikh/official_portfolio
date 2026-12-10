@@ -1,0 +1,21 @@
+/* testimonials: a quote card with avatars orbiting around it */
+.tst { padding: clamp(60px, 9vw, 120px) var(--pad); text-align: center; overflow: hidden; }
+.tst-eyebrow { font-size: 0.85rem; letter-spacing: 0.04em; color: var(--ink-dim); margin-bottom: 14px; text-transform: uppercase; }
+.tst-title { font-size: clamp(2.6rem, 8vw, 7rem); line-height: 0.92; letter-spacing: -0.06em; font-weight: 500; }
+.tst-note { margin-top: 14px; font-size: 0.9rem; color: var(--ink-dim); }
+
+.tst-stage { position: relative; margin: clamp(24px, 4vw, 48px) auto 0; width: min(100%, 860px); height: clamp(340px, 52vw, 460px); }
+.tst-orbit { position: absolute; left: 50%; top: 50%; translate: -50% -50%; rotate: -6deg; border-radius: 50%; border: 1px solid rgb(var(--fg) / 0.14); pointer-events: none; }
+
+.tst-dot { position: absolute; left: 0; top: 0; z-index: 1; display: grid; place-items: center; width: 30px; height: 30px; padding: 0; border-radius: 50%; border: 2px solid rgb(255 255 255 / 0.85); color: #fff; cursor: pointer; box-shadow: 0 6px 16px -4px rgb(0 0 0 / 0.5); will-change: transform; }
+.tst-dot[data-on="true"] { box-shadow: 0 0 0 4px rgb(var(--fg) / 0.22), 0 8px 20px -4px rgb(0 0 0 / 0.6); }
+.tst-dot:focus-visible { outline: 2px solid var(--ink); outline-offset: 4px; }
+
+.tst-card { position: absolute; z-index: 2; left: 50%; top: 50%; translate: -50% -50%; margin: 0; width: min(330px, 78%); padding: 22px 24px 18px; text-align: left; border-radius: 1.25rem; background: var(--s2); box-shadow: 0 30px 60px -25px rgb(0 0 0 / 0.7), inset 0 0 0 1px rgb(var(--fg) / 0.1); }
+.tst-quote { margin: 0; min-height: 6.4em; font-family: "Iowan Old Style", "Palatino Linotype", Georgia, serif; font-size: clamp(1.05rem, 2.3vw, 1.25rem); line-height: 1.32; font-weight: 600; color: var(--ink); animation: tst-in .5s var(--ease-out) both; }
+@keyframes tst-in { from { opacity: 0; transform: translateY(8px); } }
+.tst-who { display: flex; align-items: center; gap: 10px; margin-top: 16px; padding-top: 14px; border-top: 1px solid var(--line); font-size: 0.95rem; }
+.tst-who small { display: block; font-size: 0.78rem; color: var(--ink-dim); }
+.tst-av { flex: none; display: grid; place-items: center; width: 26px; height: 26px; border-radius: 50%; color: #fff; }
+
+@media (prefers-reduced-motion: reduce) { .tst-quote { animation: none; } }

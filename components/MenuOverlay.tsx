@@ -4,11 +4,13 @@ import { useEffect, useRef, useState } from "react";
 
 const links = [
   { href: "#skills", label: "Skills" },
-  { href: "#stack", label: "Stack" },
+  { href: "#principles", label: "Approach" },
   { href: "#services", label: "What I do" },
-  { href: "#work", label: "Work" },
-  { href: "#explore", label: "Work" },
-  { href: "#sendmyform", label: "Contact" },
+  { href: "#projects-deal", label: "Work" },
+  { href: "/projects", label: "Projects" },
+  { href: "/blog", label: "Blog" },
+  { href: "/about", label: "About" },
+  { href: "/contact", label: "Contact" },
 ];
 
 // Same idea as eng.dipsy.team: the menu is just the URL hash "#open".
