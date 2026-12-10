@@ -9,7 +9,7 @@ type Action = { id: string; label: string; hint: string; run: () => void };
 const go = (id: string) => () => document.getElementById(id)?.scrollIntoView({ behavior: "smooth" });
 
 export default function Dock() {
-  const [theme, setTheme] = useState<ThemeName>("violet");
+  const [theme, setTheme] = useState<ThemeName>("black");
   const [open, setOpen] = useState(false);
   const [q, setQ] = useState("");
   const [sel, setSel] = useState(0);

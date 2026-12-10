@@ -1,8 +1,6 @@
 export const themes = {
-  violet: { label: "Violet", dot: "#8b5cf6" },
-  ocean: { label: "Ocean", dot: "#06b6d4" },
-  sunset: { label: "Sunset", dot: "#f97316" },
-  mint: { label: "Mint", dot: "#10b981" },
+  black: { label: "Matte Black", dot: "#0c0c0c" },
+  white: { label: "Matte White", dot: "#e9e7e2" },
 } as const;
 
 export type ThemeName = keyof typeof themes;

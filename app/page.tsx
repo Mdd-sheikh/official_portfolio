@@ -8,7 +8,7 @@ import Estimator from "@/components/Estimator";
 import MenuOverlay from "@/components/MenuOverlay";
 import Services from "@/components/Services";
 import SendForm from "@/components/SendForm";
-import SignatureLab from "@/components/SignatureLab";
+import CaseStudies from "@/components/CaseStudies";
 import ImageLab from "@/components/ImageLab";
 import Dock from "@/components/Dock";
 import Intro from "@/components/Intro";
@@ -92,7 +92,7 @@ export default function Home() {
           <Skills />
           <Pipeline />
           <Terminal />
-          <SignatureLab />
+          <CaseStudies />
           <ImageLab />
           <Estimator />
 

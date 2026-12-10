@@ -24,7 +24,7 @@ export default function Globe() {
     let rx = 0.35, ry = 0, vy = 0.004, tx = 0.35;
     let dragging = false, lastX = 0, lastY = 0;
     const mouse = { x: -9999, y: -9999 };
-    let c1 = "#8b5cf6", c2 = "#22d3ee", c3 = "#f472b6";
+    let c1 = "#f2f0eb", c2 = "#c4c2bc", c3 = "#8a8883";
 
     const readColors = () => {
       const s = getComputedStyle(document.documentElement);

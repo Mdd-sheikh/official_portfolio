@@ -10,13 +10,13 @@ export default function Image() {
       <div
         style={{
           width: "100%", height: "100%", display: "flex", flexDirection: "column", justifyContent: "center",
-          padding: 90, color: "#f4f4fb",
-          background: "radial-gradient(circle at 80% 20%, #4c2a99, #07070d 60%)",
+          padding: 90, color: "#ebe9e4",
+          background: "radial-gradient(circle at 80% 20%, #2a2a2a, #0c0c0c 60%)",
         }}
       >
-        <div style={{ display: "flex", fontSize: 30, color: "#22d3ee", letterSpacing: 6 }}>WEB DEVELOPER PORTFOLIO</div>
+        <div style={{ display: "flex", fontSize: 30, color: "#c4c2bc", letterSpacing: 6 }}>WEB DEVELOPER PORTFOLIO</div>
         <div style={{ display: "flex", fontSize: 120, fontWeight: 700, marginTop: 20 }}>Aadil</div>
-        <div style={{ display: "flex", fontSize: 40, color: "#a9a9c4", marginTop: 10 }}>
+        <div style={{ display: "flex", fontSize: 40, color: "#9a9893", marginTop: 10 }}>
           React · Next.js · Node.js · Express · Razorpay · AWS
         </div>
       </div>

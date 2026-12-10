@@ -15,8 +15,8 @@
   padding: 24px;
   text-align: center;
   background:
-    radial-gradient(60% 50% at 50% 45%, rgb(139 92 246 / 0.25), transparent 70%),
-    radial-gradient(40% 40% at 85% 90%, rgb(34 211 238 / 0.15), transparent 70%),
+    radial-gradient(60% 50% at 50% 45%, rgb(var(--fg) / 0.25), transparent 70%),
+    radial-gradient(40% 40% at 85% 90%, rgb(var(--fg) / 0.15), transparent 70%),
     var(--bg);
   -webkit-mask-image: radial-gradient(circle at 50% 50%, transparent var(--hole), #000 calc(var(--hole) + 1px));
   mask-image: radial-gradient(circle at 50% 50%, transparent var(--hole), #000 calc(var(--hole) + 1px));
@@ -110,7 +110,7 @@
   width: 30vmin;
   aspect-ratio: 1;
   border-radius: 50%;
-  border: 1px solid var(--glass-line, rgb(255 255 255 / 0.14));
+  border: 1px solid var(--glass-line, rgb(var(--fg) / 0.14));
   animation: ripple 5s ease-out infinite;
 }
 

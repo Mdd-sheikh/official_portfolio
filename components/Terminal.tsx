@@ -14,12 +14,12 @@ const HELP = [
   "projects          my live websites",
   "open <n>          open project n in a new tab",
   "contact           ways to reach me",
-  "theme <name>      violet | ocean | sunset | mint",
+  "theme <name>      black | white",
   "whoami            who are you?",
   "clear             clean the screen",
 ].join("\n");
 
-const chips = ["help", "about", "skills", "projects", "theme ocean", "sudo hire-me"];
+const chips = ["help", "about", "skills", "projects", "theme white", "sudo hire-me"];
 
 function run(cmd: string): string | null {
   const [c, ...rest] = cmd.trim().split(/\s+/);

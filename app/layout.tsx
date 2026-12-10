@@ -3,6 +3,7 @@ import { Space_Grotesk, Archivo_Narrow } from "next/font/google";
 import Consent from "@/components/Consent";
 import { profile } from "@/lib/data";
 import { siteName, siteUrl, adsenseClient } from "@/lib/site";
+import "./tailwind.css";
 import "./globals.css";
 import "./creative.css";
 import "./glass.css";
@@ -64,7 +65,7 @@ export const metadata: Metadata = {
   robots: { index: true, follow: true, googleBot: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1 } },
 };
 
-export const viewport: Viewport = { themeColor: "#07070d", colorScheme: "dark" };
+export const viewport: Viewport = { themeColor: "#0c0c0c", colorScheme: "dark" };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
