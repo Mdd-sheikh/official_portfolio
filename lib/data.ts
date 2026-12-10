@@ -24,7 +24,7 @@ export const projects = [
   {
     title: "Accountune",
     kind: "Web app",
-    url: "https://accountune.netlify.app",
+    url: "https://bookwisely.netlify.app",
     image: "/projects/accountune.png",
     blurb: "A modern invoicing landing page and dashboard preview for creating invoices and tracking payments.",
     tags: ["Dashboard", "Invoicing", "UI design"],
