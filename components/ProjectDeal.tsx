@@ -5,7 +5,7 @@ import { projects } from "@/lib/data";
 const cards: DealCard[] = projects.map((p, i) => ({
   label: `${p.title}: ${p.kind}. ${p.blurb}`,
   content: (
-    <div className="h-full w-full bg-[var(--deal-bg,#1f1f1d)] text-[var(--deal-ink,#e1e0cc)] [container-type:size]">
+    <div className="h-full w-full bg-[var(--deal-bg,#1f1f1d)] text-[var(--deal-ink,#ffffff)] [container-type:size]">
       <div className="flex h-full flex-col gap-[4cqw] p-[5cqw]">
         <div
           className="min-h-0 flex-1 rounded-[4cqw] bg-cover bg-top"
@@ -32,7 +32,7 @@ export default function ProjectDeal() {
         aspect={1.2}
         radius={32}
         length={3.2}
-        tint="#e1e0cc"
+        tint="#ffffff"
         tintInk="#0c0c0c"
         shade="#000000"
         curl={90}

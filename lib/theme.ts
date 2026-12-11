@@ -1,6 +1,6 @@
 export const themes = {
   black: { label: "Matte Black", dot: "#0c0c0c" },
-  white: { label: "Matte White", dot: "#e1e0cc" },
+  white: { label: "Matte White", dot: "#ffffff" },
 } as const;
 
 export type ThemeName = keyof typeof themes;

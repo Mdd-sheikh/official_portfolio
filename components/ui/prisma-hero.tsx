@@ -114,8 +114,8 @@ const PrismaHero = ({
   videoSrc = "https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20260405_170732_8a9ccda6-5cff-4628-b164-059c500a2b41.mp4",
 }: PrismaHeroProps) => {
   return (
-    <section id="top" className="h-screen w-full bg-[var(--bg)] p-2 sm:p-3">
-      <div className="relative h-full w-full overflow-hidden rounded-2xl md:rounded-[2rem]">
+    <section id="top" className="h-screen w-full bg-[var(--bg)] p-0 sm:p-3">
+      <div className="relative h-full w-full overflow-hidden rounded-none sm:rounded-2xl md:rounded-[2rem]">
         {/* Background video */}
         <video
           autoPlay
@@ -137,7 +137,7 @@ const PrismaHero = ({
           <div className="flex items-center gap-1 rounded-b-3xl bg-black px-3 pb-3 pt-3 shadow-[0_20px_50px_-20px_rgba(0,0,0,0.9),inset_0_0_0_1px_rgba(255,255,255,0.1)] sm:gap-2 sm:px-5 md:rounded-b-[2rem] md:px-7 md:pb-4 md:pt-4">
             {/* Page links: desktop only. On phones the Menu button opens the full-screen menu instead. */}
             {navItems.map((item) => {
-              const cls = "hidden rounded-full px-3.5 py-1.5 text-sm text-[#E1E0CC]/70 no-underline transition-colors hover:bg-white/10 hover:text-[#E1E0CC] md:inline-flex md:px-5 md:py-2 md:text-[15px]";
+              const cls = "hidden rounded-full px-3.5 py-1.5 text-sm text-[#ffffff]/70 no-underline transition-colors hover:bg-white/10 hover:text-[#ffffff] md:inline-flex md:px-5 md:py-2 md:text-[15px]";
               // In-page anchors (#skills) use a plain <a>; page links use next/link.
               return item.href.startsWith("#") ? (
                 <a key={item.label} href={item.href} className={cls}>{item.label}</a>
@@ -149,15 +149,15 @@ const PrismaHero = ({
             <a
               href="#open"
               aria-haspopup="dialog"
-              className="rounded-full px-4 py-2 text-sm text-[#E1E0CC] no-underline ring-0 transition-colors hover:bg-white/10 md:hidden"
-              style={{ boxShadow: "inset 0 0 0 1px rgba(225,224,204,0.3)" }}
+              className="rounded-full px-4 py-2 text-sm text-[#ffffff] no-underline ring-0 transition-colors hover:bg-white/10 md:hidden"
+              style={{ boxShadow: "inset 0 0 0 1px rgba(255,255,255,0.3)" }}
             >
               Menu
             </a>
             {/* Contact opens the contact drawer (any link to /contact does). */}
             <Link
               href="/contact"
-              className="ml-1 rounded-full bg-[#E1E0CC] px-4 py-2 text-sm font-medium text-black no-underline transition-transform hover:scale-105 md:px-6 md:text-[15px]"
+              className="ml-1 rounded-full bg-[#ffffff] px-4 py-2 text-sm font-medium text-black no-underline transition-transform hover:scale-105 md:px-6 md:text-[15px]"
             >
               Contact
             </Link>
@@ -171,7 +171,7 @@ const PrismaHero = ({
               <h1
                 id="hero-title"
                 className="font-medium leading-[0.85] tracking-[-0.07em] text-[26vw] sm:text-[24vw] md:text-[22vw] lg:text-[16vw] xl:text-[15vw] 2xl:text-[16vw]"
-                style={{ color: "#E1E0CC" }}
+                style={{ color: "#ffffff" }}
               >
                 <WordsPullUp text={title} showAsterisk />
               </h1>
@@ -200,7 +200,7 @@ const PrismaHero = ({
                 >
                   {ctaLabel}
                   <span className="flex h-9 w-9 items-center justify-center rounded-full bg-black transition-transform group-hover:scale-110 sm:h-10 sm:w-10">
-                    <ArrowRight className="h-4 w-4" style={{ color: "#E1E0CC" }} />
+                    <ArrowRight className="h-4 w-4" style={{ color: "#ffffff" }} />
                   </span>
                 </Link>
               </motion.div>

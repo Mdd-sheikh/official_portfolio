@@ -2,7 +2,7 @@
 @import "tailwindcss/utilities.css";
 
 @theme inline {
-  --color-primary: #e1e0cc;
+  --color-primary: #ffffff;
   --color-background: #0c0c0c;
 }
 
